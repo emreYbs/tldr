@@ -1,6 +1,7 @@
 # declare
 
 > Declara variables y les da atributos.
+> Vea también: `alias`.
 > Más información: <https://www.gnu.org/software/bash/manual/bash.html#index-declare>.
 
 - Declara una variable de cadena con el valor especificado:
